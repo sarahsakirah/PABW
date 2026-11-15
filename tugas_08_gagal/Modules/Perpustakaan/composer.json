@@ -1,0 +1,10 @@
+{
+    "name": "nwidart/perpustakaan",
+    "description": "Modul manajemen koleksi buku perpustakaan",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Perpustakaan\\": "app/",
+            "Modules\\Perpustakaan\\Database\\Seeders\\": "database/seeders/"
+        }
+    }
+}
