@@ -1,0 +1,1 @@
+{"name":"Buku","alias":"buku","description":"Pengelolaan koleksi buku","keywords":[],"priority":0,"providers":["Modules\\Buku\\Providers\\BukuServiceProvider"],"files":[]}

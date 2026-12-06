@@ -1,0 +1,1 @@
+{"name":"Peminjaman","alias":"peminjaman","description":"Pencatatan peminjaman buku","keywords":[],"priority":0,"providers":["Modules\\Peminjaman\\Providers\\PeminjamanServiceProvider"],"files":[]}

@@ -1,0 +1,4 @@
+<?php
+use Illuminate\Support\Facades\Route;
+use Modules\Peminjaman\Http\Controllers\PeminjamanController;
+Route::middleware('auth')->prefix('peminjaman')->name('peminjaman.')->group(function(){Route::get('/',fn()=>\Inertia\Inertia::render('Peminjaman/Index'))->name('index');Route::get('/data',[PeminjamanController::class,'index'])->name('data');Route::post('/',[PeminjamanController::class,'store'])->name('store');Route::put('/{peminjaman}',[PeminjamanController::class,'update'])->name('update');Route::delete('/{peminjaman}',[PeminjamanController::class,'destroy'])->name('destroy');Route::get('/bukti/{peminjaman}',function(\Modules\Peminjaman\Models\Peminjaman $peminjaman){abort_unless($peminjaman->bukti_path && \Illuminate\Support\Facades\Storage::disk('public')->exists($peminjaman->bukti_path),404);return \Illuminate\Support\Facades\Storage::disk('public')->response($peminjaman->bukti_path);})->name('bukti');});
